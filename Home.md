@@ -1,4 +1,3 @@
-Welcome to the vht wiki!
+Welcome to the Valhalla Tracker wiki!
 
-here, you can add documentation
-or not
+
