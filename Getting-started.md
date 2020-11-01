@@ -3,7 +3,7 @@ In order to use Valhalla Tracker, you will need to have JACK set up and running,
 
 It is important that whatever synth setup you use, it connects through jack-midi. Bridging will work real-time, but won't allow freewheel rendering, which is one of the main "selling points" of the app.
 
-If you have a midi controller, I strongly suggest you use it. vht was written with one in mind.
+If you have a midi controller, I strongly suggest you use it. Vht was written with one in mind.
 
 ## ports
 If there are no connections open, as will happen on first run, the port configuration will show:
