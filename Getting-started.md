@@ -6,4 +6,14 @@ It is important that whatever synth setup you use, it connects through jack-midi
 If you have a midi controller, I strongly suggest you use it. Vht was written with one in mind.
 
 ## ports
+If there are no connections open, as will happen on first run, the port configuration will show:
 
+![ports window](https://rdybka.github.io/vht/img/ports.png)
+
+These settings are module-wide. Ticking _active_ will connect to given port. Unavailable means it's been set up (either in this window or in preferences) but can't be found. Unticking _keep_ will remove it.
+
+Drop-down on the right selects which output port to configure. Port 00 is always active, other will be opened if there's anything to connect to. 
+
+**Prt:0** on status bar indicates which port to route midi-in to. Only useful if you use a midi controller.
+
+Default input/output can be set in preferences.
