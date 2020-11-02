@@ -14,7 +14,7 @@ The top right pane (if revealed) shows the list of sequences in the module. * re
 * captured midi triggers are handled by sequencing engine directly (will work headless)
 
 Buttons:
-* + adds a new sequence
+* plus adds a new sequence
 * x is panic
 * loop indicates play-mode (looping/timeline)
 
