@@ -2,7 +2,7 @@ A sequence is a list of tracks with its own length and rpb (rows per beat). Main
 
 ![sequence edit options](https://rdybka.github.io/vht/img/seqprop1.png)
 
-The top right pane (if revealed) shows the list of sequences in the module. * reveals the menu, = drags
+The top right pane (if revealed) shows the list of sequences in the module. * opens the menu, = drags
 * left click selects
 * right/mid clicks work as configured with r & m
 
@@ -18,4 +18,4 @@ Buttons:
 * x is panic
 * loop indicates play-mode (looping/timeline)
 
-
+tbc
