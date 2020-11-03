@@ -1,3 +1,3 @@
 Welcome to the Valhalla Tracker wiki!
 
-(a quick, technical what does what so far)
+(this will start off as a quick guide for early adopters, that later can be built on)
